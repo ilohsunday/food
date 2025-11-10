@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Restaurant Menu</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f2460d",
+              "background-light": "#f8f6f5",
+              "background-dark": "#221410",
+              "content-light": "#181311",
+              "content-dark": "#f8f6f5",
+              "subtle-light": "#8a6b60",
+              "subtle-dark": "#a89995",
+              "surface-light": "#ffffff",
+              "surface-dark": "#2d1b15",
+              "surface-container-light": "#f5f1f0",
+              "surface-container-dark": "#39241e",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative min-h-screen w-full flex flex-col group/design-root">
+<header class="sticky top-0 z-10 bg-surface-light/80 dark:bg-surface-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<button class="text-content-light dark:text-content-dark flex size-10 shrink-0 items-center justify-center rounded-full" id="arrowback">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-content-light dark:text-content-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">The Gourmet Garden</h1>
+</div>
+</header>
+<main class="flex-1 pb-28">
+<div class="px-4 py-3">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-subtle-light dark:text-subtle-dark">search</span>
+<input class="form-input flex w-full h-12 min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-content-light dark:text-content-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-surface-container-light dark:bg-surface-container-dark placeholder:text-subtle-light placeholder:dark:text-subtle-dark pl-12 pr-4 text-base font-normal leading-normal" placeholder="Search for a dish..." value=""/>
+</div>
+</div>
+<div class="flex gap-3 px-4 py-2 overflow-x-auto whitespace-nowrap" style="scrollbar-width: none; -ms-overflow-style: none;">
+<style>
+                .no-scrollbar::-webkit-scrollbar {
+                    display: none;
+                }
+            </style>
+<div class="no-scrollbar flex gap-3">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">All</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-container-light dark:bg-surface-container-dark pl-4 pr-4">
+<p class="text-content-light dark:text-content-dark text-sm font-medium leading-normal">Appetizers</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-container-light dark:bg-surface-container-dark pl-4 pr-4">
+<p class="text-content-light dark:text-content-dark text-sm font-medium leading-normal">Main Course</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-container-light dark:bg-surface-container-dark pl-4 pr-4">
+<p class="text-content-light dark:text-content-dark text-sm font-medium leading-normal">Desserts</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-container-light dark:bg-surface-container-dark pl-4 pr-4">
+<p class="text-content-light dark:text-content-dark text-sm font-medium leading-normal">Drinks</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-container-light dark:bg-surface-container-dark pl-4 pr-4">
+<p class="text-content-light dark:text-content-dark text-sm font-medium leading-normal">Specials</p>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4 p-4">
+<div class="flex flex-col gap-2 bg-surface-light dark:bg-surface-dark p-2 rounded-xl">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A classic Margherita Pizza with fresh basil and mozzarella cheese on a thin crust." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_HpjPfsmSitiOhZis3vO_7FpqiNbF4Xgc1fdDB6YgnNsna7c-BK2q0em4ctUk9oPwLMWUkk9TVKGsyx5nAfK0wTQghi7e1V6ZHG2ac3SfcDPaTwgrzuHRImE4dfLrEgVOokJt2J2SDFbkl99h9cd4p3Sa0aRiSgn-kpLF7wEqa070qLNt8jGN-QM5PE09oqm4RQ6N2XmstCDr3d1K9sS7v1weN5AOELDNCmc8kMq57qdn2ohrnzNwE5qFv5fNL_eqT4KKcWJPOs0l");'></div>
+<div class="flex flex-col p-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">Margherita Pizza</p>
+<div class="flex justify-between items-center mt-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">₦15,500</p>
+<button class="flex items-center justify-center size-8 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 bg-surface-light dark:bg-surface-dark p-2 rounded-xl">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A fresh Caesar Salad in a white bowl with croutons, parmesan, and dressing." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJt-IKHkNmRxdLiRmSt5rx4ChYERGWNHbV0zu--20MYwS1qcTiIV2xf_7O9wGRvaalBFIlIHJzjLwipNFljD07S-q7YHfG0F_mwsG_AjCKKp6zOilZ925opu740nl8vc-4U9za1wncGPDfg6pguOqAMF9dOt6Js2CAvbYvsUUwgbqJaBfP0Wnj3mCpdKVaxFmNJKjfuhsP41Hx7NVT4CEnb9bttJrU7KQ6QWEuzQu1GxX03SD4tASxIwWjTgfDQ08rPLAUiD8meC52");'></div>
+<div class="flex flex-col p-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">Caesar Salad</p>
+<div class="flex justify-between items-center mt-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">₦11,400</p>
+<button class="flex items-center justify-center size-8 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 bg-surface-light dark:bg-surface-dark p-2 rounded-xl">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A plate of Spaghetti Carbonara with a creamy sauce, pancetta, and black pepper." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxusiKBsuvfhJKNosP3LVtqV6N_Rr7isRrmpLWZXqm7kn1pM0Rc_Ar9lt_VMh5jlmExP_KXna96MaTL4BYKXDz2a4JTUN2pIygxsORIljgHgbruY3yyoDo9MIS3X8XGI5SSjxFeVejWa6qBw7JSVODjGUQ_jd4EL90N_MBouE8fq-IpbxFLq1jATtBy_IhkPF2V2DTjkGi0pvZhKFUWsUZtffUPYdLp4Limyw_LRhT7ujWc9VTSaYskxuQOYX66Qqt2bYC7TjlN1B2");'></div>
+<div class="flex flex-col p-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">Spaghetti Carbonara</p>
+<div class="flex justify-between items-center mt-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">₦18,000</p>
+<button class="flex items-center justify-center size-8 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 bg-surface-light dark:bg-surface-dark p-2 rounded-xl">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A slice of Tiramisu dessert on a plate, dusted with cocoa powder." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZScumsBtN1Rhd7ZT6I889VrQxQa-D7UgmxsAojjk-I3-21_GTREnrbAe6JJr5jLspiWa_Ppn8kQDyGpd6fvDqIGAGs51E2fqrH3aINhbQ8PaxncuBBnKbQz1s7uutTTlr6qvsdjned_FEjHtVmZqCOZbHKdHkRhu7U420G4ityRSatiEwTpY22CSBcg1wPh0QVkl0sVKvT8d6ifHD--ffZu0MKf_Xb0ySQNIbRWnbygX2NqWDiV7T5ERfbsQQfqJOFeO9vS0nyWRF");'></div>
+<div class="flex flex-col p-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">Tiramisu</p>
+<div class="flex justify-between items-center mt-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">₦9,300</p>
+<button class="flex items-center justify-center size-8 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 bg-surface-light dark:bg-surface-dark p-2 rounded-xl">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A juicy grilled steak with herbs on a wooden board." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAuktsNofVD83Vnq2Larqk8QGfo5yPs3gUpcJmA3SNvbSfO2tIwEt81JzFa5V7SVakVbhMfIXSsVoIO4EmGlOtI3KXqZziN4gIgYWHQVO6JM5G3peVIXq5vr9yYK70upjGEmTh1RctAoaF1AEfEMDtZ8ELdSUtAajwrGwMOG2q5PjoWJa6hovgGqa-VnAJX0g12JP9Y2fRN8TLocO9RYL0cG-Pnf3a3ltLO3R2GHEH1gz9LgmTxRGmz5JkGqYVKj8JDdMTnPIgVxKn4");'></div>
+<div class="flex flex-col p-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">Ribeye Steak</p>
+<div class="flex justify-between items-center mt-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">₦34,200</p>
+<button class="flex items-center justify-center size-8 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 bg-surface-light dark:bg-surface-dark p-2 rounded-xl">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A glass of refreshing mojito with mint and lime." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAEBKvl1DfsQK1DuPrEIbVBK_hPhXdeszaIvOkSxlJ7DJ93wIiyvOALpnCeJ9e5IPq1UgiGDIk9G5-WPZ7BQmRMMtaTu_o0EObuwAH-Rgz6OfGK5uKW8lahPMxO6bzEwNZFxCKNzyEu0BpHlJ4IY39Pe8xJGpIBu3UFzXXhDPMbKm3Sh2ABtyrwvTsoifz2foTdfxGzlkJKSdLRdaCEEaFLYfetrOoI5EyUUUrlQehGY7-kexcvKl7lS2HZJU-qxKG7Ez28vlXw0PZ");'></div>
+<div class="flex flex-col p-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">Mojito</p>
+<div class="flex justify-between items-center mt-2">
+<p class="text-content-light dark:text-content-dark text-base font-bold leading-normal">₦9,600</p>
+<button class="flex items-center justify-center size-8 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 p-4 flex justify-center z-20">
+<button class="flex w-full max-w-sm cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-primary text-white text-base font-bold leading-normal shadow-lg gap-3" id="viewcart">
+<span class="material-symbols-outlined text-2xl">shopping_bag</span>
+<span class="truncate">View Cart (3)</span>
+</button>
+</div>
+</div>
+
+<script type="text/javascript" charset="utf-8">
+    document.querySelector('#arrowback').onclick=()=>{
+        location.href = 'index.html';
+    }
+    
+    document.querySelector('#viewcart').onclick=()=>{
+        location.href = 'cart.html';
+    }
+</script>
+</body>
+</html>

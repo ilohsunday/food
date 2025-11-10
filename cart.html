@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Cart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f2460d",
+              "background-light": "#f8f6f5",
+              "background-dark": "#221410",
+              "content-light": "#181311",
+              "content-dark": "#f8f6f5",
+              "subtle-light": "#8a6b60",
+              "subtle-dark": "#a1908a",
+              "surface-light": "#ffffff",
+              "surface-dark": "#2a1a15",
+              "border-light": "#e6dedb",
+              "border-dark": "#4a362f",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 flex items-center justify-between bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<button class="flex size-10 shrink-0 items-center justify-center text-content-light dark:text-content-dark" id="arrowback">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight text-content-light dark:text-content-dark flex-1 text-center">My Cart</h1>
+<div class="size-10 shrink-0"></div> 
+</header>
+<main class="flex-grow pb-40">
+<div class="flex flex-col gap-4 p-4">
+<div class="flex items-center gap-4 rounded-lg bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16" data-alt="A close-up of a spicy tuna roll with sesame seeds" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBn4aN0Flq8tTx_dhzeuT4uZtqRams2KUE9Wii_rDgBAdXi6AtTN4L6COIVmnlV-t4ivMa9fUHEyzlL4HNpDhFTBlcLNO7pE8L5MdzFCkuIwayK1C4XTqB6MsN67X0rLdzZemuM31UhfVPFk5x7CBenyT_MHr0OCfgb4nIFUxjeQCCdPd7_bSKwFj0l4DvCDU39pwBnZsUJYrAOsil1cOQIQ3PCqHQvdk73daX254H0PB9tCZYGQqj9sxq6LEs2DHvli-HJJmN_K71b");'></div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-base font-semibold leading-normal text-content-light dark:text-content-dark">Spicy Tuna Roll</p>
+<p class="text-sm font-medium leading-normal text-primary">₦7,500</p>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-3 text-content-light dark:text-content-dark">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-background-light dark:bg-background-dark cursor-pointer text-lg font-medium">-</button>
+<span class="text-base font-bold leading-normal w-4 text-center">2</span>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-background-light dark:bg-background-dark cursor-pointer text-lg font-medium">+</button>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16" data-alt="A bowl of chicken teriyaki with rice and broccoli" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIBjs223JaE0QKQIV0xc6jBrKE2cjs0UCam1Nwrfj-3b63_VhTuGTziNzRk8hZipYtgCHOeeS6SaC5LQkl0N59EU03vtwZ0W4VASUG7220eMHAFEcpLk9sJJwciniw7zJkEj-EY8pERdsWvAuLmxXGgrYKfRSNgagKYoHMdLk_mu0PpTrpAG2lMoIkSFsKV-idVdfWzsUSfh-wdxTfDXlnWPJ_mFo-QG6WDc1uhswWFzuRWhzCXGDfZveHfUr2LwJCLPTywcPJmqBs");'></div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-base font-semibold leading-normal text-content-light dark:text-content-dark">Chicken Teriyaki Bowl</p>
+<p class="text-sm font-medium leading-normal text-primary">₦9,800</p>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-3 text-content-light dark:text-content-dark">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-background-light dark:bg-background-dark cursor-pointer text-lg font-medium">-</button>
+<span class="text-base font-bold leading-normal w-4 text-center">1</span>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-background-light dark:bg-background-dark cursor-pointer text-lg font-medium">+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4">
+<div class="flex items-end gap-2">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-content-light dark:text-content-dark">Promo Code</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-content-light dark:text-content-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark focus:border-primary h-12 placeholder:text-subtle-light dark:placeholder:text-subtle-dark px-4 text-base font-normal leading-normal" placeholder="Enter code" value=""/>
+</label>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary/20 text-primary text-sm font-bold leading-normal tracking-wide hover:bg-primary/30 transition-colors">
+<span class="truncate">Apply</span>
+</button>
+</div>
+</div>
+<div class="p-4">
+<div class="flex flex-col gap-3 rounded-lg bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="flex justify-between items-center">
+<p class="text-base text-subtle-light dark:text-subtle-dark">Subtotal</p>
+<p class="text-base font-medium text-content-light dark:text-content-dark">₦24,800</p>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-base text-subtle-light dark:text-subtle-dark">Taxes &amp; Fees</p>
+<p class="text-base font-medium text-content-light dark:text-content-dark">₦1,500</p>
+</div>
+<hr class="border-border-light dark:border-border-dark my-2"/>
+<div class="flex justify-between items-center">
+<p class="text-lg font-bold text-content-light dark:text-content-dark">Total</p>
+<p class="text-xl font-bold text-content-light dark:text-content-dark">₦26,300</p>
+</div>
+</div>
+</div>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 z-10 bg-surface-light dark:bg-surface-dark p-4 border-t border-border-light dark:border-border-dark shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-6 bg-primary text-white text-base font-bold leading-normal tracking-wide hover:opacity-90 transition-opacity" id="proceedpayment">
+<span class="truncate">Proceed to Checkout</span>
+</button>
+</footer>
+</div>
+
+<script type="text/javascript" charset="utf-8">
+    document.querySelector('#arrowback').onclick=()=>{
+        location.href = 'menu.html';
+    }
+    
+    document.querySelector('#proceedpayment').onclick=()=>{
+        location.href = 'payment.html';
+    }
+</script>
+</body></html>
